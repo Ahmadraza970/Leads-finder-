@@ -40,7 +40,7 @@ export default function Hero() {
       {/* Content */}
       <motion.div
         style={{ y: reduced ? 0 : contentY }}
-        className="relative mx-auto flex min-h-svh max-w-5xl flex-col items-center justify-center px-5 pb-64 pt-36 text-center md:px-8 md:pb-72"
+        className="relative mx-auto flex min-h-svh max-w-5xl flex-col items-center justify-center px-5 pb-12 pt-36 text-center md:px-8 md:pb-72"
       >
         <motion.div
           initial={{ opacity: 0, y: 24 }}
@@ -121,7 +121,7 @@ export default function Hero() {
       <motion.a
         href="#rooms"
         aria-label="Scroll to rooms"
-        className="absolute bottom-44 left-1/2 z-10 -translate-x-1/2 text-cream/70"
+        className="absolute bottom-44 left-1/2 z-10 hidden -translate-x-1/2 text-cream/70 md:block"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 1.4, duration: 0.8 }}
@@ -136,7 +136,7 @@ export default function Hero() {
       </motion.a>
 
       {/* Booking widget overlapping hero */}
-      <div className="absolute inset-x-0 bottom-0 z-20 px-5 pb-10 md:px-8">
+      <div className="relative z-20 mt-8 px-5 pb-10 md:absolute md:inset-x-0 md:bottom-0 md:mt-0 md:px-8">
         <BookingWidget />
       </div>
     </section>

@@ -1,4 +1,4 @@
-﻿export const UNSPLASH_BASE = "https://images.unsplash.com";
+export const UNSPLASH_BASE = "https://images.unsplash.com";
 
 export const FALLBACK_IMAGE_ID = "photo-1582719508461-905c673771fd";
 
