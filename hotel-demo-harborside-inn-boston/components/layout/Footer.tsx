@@ -62,8 +62,9 @@ export default function Footer() {
           <div>
             <Logo variant="light" />
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-cream/60">
-              A welcoming address on Boston waterfront — where warm hospitality
-              meets modern comfort, just opposite the New High Court.
+              A welcoming address on the Boston waterfront — where warm
+              hospitality meets modern comfort, steps from the harbor and
+              downtown.
             </p>
             <div className="mt-6 flex gap-3">
               {SOCIALS.map((s) => (
