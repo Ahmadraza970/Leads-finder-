@@ -1,4 +1,4 @@
-export const UNSPLASH_BASE = "https://images.unsplash.com";
+﻿export const UNSPLASH_BASE = "https://images.unsplash.com";
 
 export const FALLBACK_IMAGE_ID = "photo-1582719508461-905c673771fd";
 
@@ -14,8 +14,9 @@ export function imageSrc(src: string, w: number, q = 80): string {
 
 export function avatarFallback(name: string): string {
   const initials = name
-    .split(" ")
-    .map((n) => n[0])
+    .split(/\s+/)
+    .map((n) => n.charAt(0))
+    .filter((c) => /[a-z0-9]/i.test(c))
     .slice(0, 2)
     .join("")
     .toUpperCase();
