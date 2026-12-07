@@ -55,11 +55,10 @@ checked by a human before it is used.
 | `pipeline/daily_lead_digest.py` | The daily digest (stdlib-only Python, no dependencies) |
 | `pipeline/queries.txt` | Serper discovery queries, rotated daily |
 | `outputs/` | Committed results of the daily digest |
-| `usa_hotel_leads.csv`, `google_sheets_leads.csv` | Lead source data |
-| `hotel_agent.py`, `batch_discover.py`, `usa_hotel_agent.py`, … | Local research/discovery scripts (run manually) |
-| `.agents/skills/hotel-website-outreach/` | The outreach skill: prospecting, lead management, ROI and drafting helpers |
+| `usa_hotel_leads.csv`, `usa_hotel_leads_export.csv`, `google_sheets_leads.csv`, `verified.json` | Lead source data |
+| `.agents/skills/hotel-website-outreach/` | Outreach config templates (`config.example.json`, `serper_config.example.json`) and lead data |
 | `hotel-demo-*/`, `goa_leads_site/`, `demo_hotel.html` | Demo sites built for prospects |
-| `bug-finder/`, `contracts/` | Side projects kept in this repo |
+| `bug-finder/` | Side project kept in this repo |
 
 ## Setup
 
