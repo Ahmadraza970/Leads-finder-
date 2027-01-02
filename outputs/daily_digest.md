@@ -1,4 +1,4 @@
-# Daily Lead Digest — 2027-01-01
+# Daily Lead Digest — 2027-01-02
 
 Discovery and scoring only. **No outreach is sent by this pipeline** — leads here are research for human-reviewed, manually sent messages.
 
